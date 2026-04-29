@@ -1,5 +1,3 @@
-
-
 - 
 Criar um repositório no Github para o encontro
 E subir um primeiro arquivo lá 
