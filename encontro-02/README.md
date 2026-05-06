@@ -1,8 +1,9 @@
-- Primeiro Encontro 
-- Boas vindas
-- Github
+- Mais alguns toques sobre Github 
+    - Segurança no repositório
+    - Regras de quem pode ou não aprovar 
+
 - Vermos HTTP
 - Postman
-- Lição de casa (opcional)
---> https://webhook.site
 
+- Vamos para o Postman 
+--> https://webhook.site
